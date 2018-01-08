@@ -18,7 +18,7 @@ Leave the Orientation as `Orthogonal`, while setting the Map Size to Width `40` 
 
 After clicking OK you should find your screen now looks something like this:
 
-![Empty Map](https://i.imgur.com/v3XeQ5e.png)
+![Empty Map](https://i.imgur.com/i2VBIEU.png)
 
 ### Step 3: Add a tileset
 
