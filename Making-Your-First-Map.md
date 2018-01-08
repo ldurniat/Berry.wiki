@@ -1,7 +1,5 @@
 NOTE: This tutorial is based on project [lime-tutorials](https://github.com/anthonymoralez/lime-tutorials).
 
-## Making Your First Map 
-
 Being able to make a map in Tiled and load it up in Berry is the most important aspect and luckily it is very simple.
 
 ### Step 1: Download and install Tiled
