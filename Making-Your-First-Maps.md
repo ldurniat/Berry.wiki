@@ -85,3 +85,5 @@ Please remember to update your orientation settings in your build.settings file 
 ### Step 7: Bask in your awesomeness
 
 Congratulations, you just made your first mobile capable tile map! Does it give you a warm and fuzzy feeling inside? No? Then check out the second tutorial to add a bit more excitement to your map.
+
+Resources: [Tiled-map-for-Berry](https://github.com/ldurniat/Tiled-map-for-Berry).
