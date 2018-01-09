@@ -47,4 +47,4 @@ if layer then
 end
 ```
 
-[Play Animation](https://i.imgur.com/smEnDMW.gifv)
+![Play Animation](https://i.imgur.com/smEnDMW.gif)
