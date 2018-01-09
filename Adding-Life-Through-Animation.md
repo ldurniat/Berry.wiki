@@ -18,7 +18,7 @@ If you run your game now you will notice something, your animation no longer pla
 
 Now that you have your sequences set up you are ready to test them in game and just like the Properties tutorial we now need to get access to our animated objects. Then after we have it we can start playing it.
 
-```
+```lua
 -- We first need to get access to the layer our objects is on, the name is specified in Tiled
 local layer = map:getObjectLayer( 'Object Layer 1' )
 
