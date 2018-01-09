@@ -32,5 +32,5 @@ I have also set the bodyType to static in the Object Properties to make sure it 
 
 If you run your game now you will see that polygon shape replace circle shape for santa object.
 
-![Complete](https://i.imgur.com/kY9qaTi.png)
+![Complete](https://i.imgur.com/OR0TNpm.png)
 
