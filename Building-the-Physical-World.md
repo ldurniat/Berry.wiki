@@ -1,6 +1,6 @@
 Being able to include Coronas physics features in your map is both fun and easy, at the time of writing there are two ways to do so and more will be added at a later time.
 
-This tutorial is going to deal with the first method, using tile properties just like we did in the previous tutorial: "Taking Advantage of Properties".
+This tutorial is going to deal with the first method, using tile properties just like we did in the previous tutorial [Taking Advantage of Properties](https://github.com/ldurniat/Berry/wiki/Taking-Advantage-of-Properties).
 
 ### Step 1: Creating your properties
 
@@ -24,4 +24,4 @@ What you can do now to have a play is add any Corona physics properties to your 
 
 ![More Properties](https://i.imgur.com/YXyOMTp.png)
 
-Using the property of bodyType with the value of static on the platform tiles in your tileset you would be able to give the rest of your world some collision, however in a later tutorial we will see how this can be acomplished easier and more efficiently.
+Using the property of `bodyType` with the value of static on the platform tiles in your tileset you would be able to give the rest of your world some collision, however in a later tutorial we will see how this can be acomplished easier and more efficiently.
